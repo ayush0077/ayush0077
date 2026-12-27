@@ -6,7 +6,7 @@
 
 
 - 👨🏿‍💻 All of my projects are available at **[www.github.com/ayush0077](https://www.github.com/ayush0077)**
-- 💼 Portfolio at **[[www.ayush-tamrakar.com.np](http://www.ayush-tamrakar.com.np)](https://ayush-tamrakar.com.np/)**
+- 💼 Portfolio at **(https://ayush-tamrakar.com.np/)**
 - 📫 How to reach me **ayush.tamrakar.90@gmail.com**
 - 💼 LinkedIn profile **[https://www.linkedin.com/in/ayush-tamrakar-618902191/](https://www.linkedin.com/in/ayush-tamrakar-618902191/)**
 
